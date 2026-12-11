@@ -1,8 +1,8 @@
 {
-  "total_steps": 14246,
-  "current_loss": 0.6837127208709717,
-  "best_loss": 0.6837127208709717,
-  "timestamp": "2026-12-10T23:04:28.339902",
+  "total_steps": 12025,
+  "current_loss": 0.7907407283782959,
+  "best_loss": 0.7907407283782959,
+  "timestamp": "2026-12-11T04:05:31.130238",
   "device": "cpu",
-  "training_hours": 5.000148925118976
+  "training_hours": 5.000447618166605
 }
